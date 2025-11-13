@@ -1,0 +1,12 @@
+name: surv-ano
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - opencv
+  - matplotlib
+  - pandas
+  - pip
+  - pip:
+      - scikit-learn

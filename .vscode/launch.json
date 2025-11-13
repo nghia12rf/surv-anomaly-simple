@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Run main",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "surv-anomaly-simple/src/main.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--input", "data/sample.mp4",
+        "--output", "outputs/out.mp4",
+        "--show"
+      ]
+    }
+  ]
+}
